@@ -4,7 +4,7 @@
 
 I build tools that trace security exposure, catch silent automation failures and test how systems behave under load.
 
-My background in paid advertising shapes how I approach software. A campaign can record 100 submissions and a CRM can show 100 rows while three people never make it through. I want to know which three, where the trail ends and what the available records can actually prove.
+My background shapes how I approach software. A campaign can record 100 submissions and a CRM can show 100 rows while three people never make it through. I want to know which three, where the trail ends and what the available records can actually prove.
 
 ## Selected work
 
