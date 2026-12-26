@@ -29,4 +29,4 @@ I define the problem and acceptance criteria and use AI coding agents for implem
 
 ## Contact
 
-For work or collaboration, [open a public inquiry](https://github.com/DanielAPayne/DanielAPayne/issues/new?title=Professional%20inquiry) with a short description and a public way to reach you. Keep personal data, credentials and incident details out of public issues.
+For work or collaboration email entire-apples.9a@icloud.com or, [open a public inquiry](https://github.com/DanielAPayne/DanielAPayne/issues/new?title=Professional%20inquiry) with a short description and a public way to reach you. Keep personal data, credentials and incident details out of public issues.
